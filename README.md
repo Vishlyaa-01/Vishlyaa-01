@@ -3,17 +3,17 @@
 
 ### Computer Science Graduate | Software Developer
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Currently pursuing M.Sc. Computer Science.
-- 🎓 Completed B.Sc. Computer Science with 71.09%.
-- 💼 Completed 120 hours of On-the-Job Training at SPPU Research Park Foundation.
-- 💻 Interested in Full-Stack Development and Software Engineering.
-- 🌱 Currently exploring C#, .NET, ASP.NET and Python.
-- 🚀 Open to entry-level software development opportunities and internships.
-- 📍 Based in Pune, Maharashtra, India.
+- Currently pursuing M.Sc. Computer Science.
+- Completed B.Sc. Computer Science with 71.09%.
+- Completed 120 hours of On-the-Job Training at SPPU Research Park Foundation.
+- Interested in Full-Stack Development and Software Engineering.
+- Currently exploring C#, .NET, ASP.NET and Python.
+- Open to entry-level software development opportunities and internships.
+- Based in Pune, Maharashtra, India.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Programming Languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -41,7 +41,7 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
 
-## 💼 Internship Experience
+## Internship Experience
 
 **SPPU Research Park Foundation, Pune**
 
@@ -59,7 +59,7 @@ My responsibilities included:
 - Manpower cost calculation
 - Web application development and database integration
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### Digital Consultant – DPR Generator
 A web application designed to automate Detailed Project
@@ -91,13 +91,13 @@ access to patient medical records across hospitals.
 
 **Tech Stack:** ASP.NET, C#, MongoDB
 
-## 📜 Certifications
+## Certifications
 
 - Core Java Programming – Disha Computer Institute
 - C and C++ Programming – Disha Computer Institute
 - OJT Completion Certificate – SPPU Research Park Foundation
 
-## 🤝 Connect With Me
+## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishal-yadav-7b514a404)
 
